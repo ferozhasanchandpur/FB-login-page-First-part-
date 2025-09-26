@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F0F2F5;
+}
+.parents-box{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    height: 100vh;
+}
+.logo-box{
+    width: 400px;
+}
+
+.logo-box img{
+    width: 300px;
+    margin-bottom:5px;
+}
+.logo-box p{
+    font-size: 24px;
+}
+.form-box{
+    width: 500px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: 2px 3px 4px;
+
+}
+form{
+    background: #FFFFFF;
+}
+input[type="email"],input[type="password"]{
+    display: block;
+    background-color: #fff;
+    margin: 20px auto;
+    width: 400px;
+    padding: 10px;
+    border: 1.5px solid rgb(200 200 200);
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.loginbtn{
+    border: none;
+    background-color: #1877F2;
+    width: 400px;
+    display: block;
+    margin:0 auto ;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+.fpassword{
+    text-decoration: none;
+    width: 100%;
+    display: block;
+    margin: 20px auto;
+    color: #1877F2;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   background:#FFFFFF;
+}
+hr{
+    border-top: 1px solid rgba(128,128 ,128,0.614);
+}
+.createnacc{
+    text-decoration: none;
+    background-color: #42B72A;
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+    color: #ffffff;
+    border-radius: 5px;
+    padding: 10px;
+
+}
